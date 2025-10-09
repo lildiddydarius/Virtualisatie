@@ -27,9 +27,9 @@ services:
       - "8080:80"
     environment:
       DB_HOST: db
-      DB_DATABASE: osticket
+      DB_NAME: osticket
       DB_USER: osticketuser
-      DB_PASSWORD: osticketpass
+      DB_PASS: osticketpass
     restart: always
 
 volumes:
