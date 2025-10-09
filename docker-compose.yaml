@@ -19,7 +19,7 @@ services:
     - db_data:/var/lib/mysql    
 
   web:
-    image: osticket:/osticket
+    image: osticket/osticket:latest
     container_name: osticket_web
     depends_on:
       - db
