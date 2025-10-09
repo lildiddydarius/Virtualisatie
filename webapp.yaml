@@ -1,0 +1,15 @@
+# Kyrillos Al Shamany
+# Studentnummer: 569728
+# AI-hulp: OpenAI gebruikt
+
+version: "3.9"
+services: 
+  web:
+    image: nginx:latest
+    ports:
+      - "8080:80"
+  db:
+    image: mysql:8
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      
