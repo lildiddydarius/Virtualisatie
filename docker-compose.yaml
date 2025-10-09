@@ -28,7 +28,8 @@ services:
     image: osticket/osticket:latest
     container_name: osticket_web
     depends_on:
-      - db
+      db:
+        condition: service_healthy
     ports:
       - "8080:80"
     environment:
