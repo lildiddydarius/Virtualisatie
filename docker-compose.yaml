@@ -9,7 +9,7 @@ services:
     container_name: osticket_db
     restart: always
     environment:
-      MYSQL_ROOTPASSWORD: rootpass
+      MYSQL_ROOT_PASSWORD: rootpass
       MYSQL_DATABASE: osticket
       MYSQL_USER: osticketuser
       MYSQL_PASSWORD: osticketpass
@@ -26,10 +26,10 @@ services:
     ports:
       - "8080:80"
     environment:
-      MYSQL_HOST: db
-      MYSQL_DATABASE: osticket
-      MYSQL_USER: osticketuser
-      MYSQL_PASSWORD: osticketpass
+      DB_HOST: db
+      DB_DATABASE: osticket
+      DB_USER: osticketuser
+      DB_PASSWORD: osticketpass
     restart: always
 
 volumes:
