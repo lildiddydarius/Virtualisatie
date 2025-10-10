@@ -25,7 +25,7 @@ services:
       retries: 20   
 
   web:
-    image: osticket/osticket:v1.17.2
+    image: osticket/osticket:1.18.1-php8.1-apache
     container_name: osticket_web
     depends_on:
       db:
