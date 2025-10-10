@@ -33,10 +33,10 @@ services:
     ports:
       - "8080:80"
     environment:
-      MYSQL_HOST: db
-      MYSQL_DATABASE: osticket
-      MYSQL_USER: osticketuser
-      MYSQL_PASSWORD: osticketpass
+      DB_HOST: db
+      DB_NAME: osticket
+      DB_USER: osticketuser
+      DB_PASS: osticketpass
     restart: always
 
 volumes:
