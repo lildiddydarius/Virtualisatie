@@ -13,7 +13,7 @@ services:
       MYSQL_DATABASE: osticket
       MYSQL_USER: osticketuser
       MYSQL_PASSWORD: osticketpass
-
+    command: --default-authentication-plugin=mysql_native_password
     ports:
     - "3306:3306"
     volumes: 
